@@ -8,4 +8,3 @@ Welcome to the Web Fundamentals for Journalists II (Spring 2018) Wiki!
 **Additional Resources**
 * [Flexbox Cheatsheet](https://www.sketchingwithcss.com/samplechapter/cheatsheet.html)
 * [Flexbox Examples](https://yoksel.github.io/flex-cheatsheet/)
-* [A Visual Guide to CSS Flexbox)(A Visual Guide to CSS3 Flexbox Properties)
