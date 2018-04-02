@@ -7,6 +7,7 @@ Welcome to the Web Fundamentals for Journalists II (Spring 2018) Wiki!
 * [CSS Transform](https://docs.google.com/presentation/d/1r5Z92QpSpx0bSVabzjQhVPoMF2xvONaPWzz4uA4_edg/edit?usp=sharing)
 * [CSS Transitions](https://docs.google.com/presentation/d/1zWePl9Wb5CZPaqp_ujvMPF_9I_R6LotEj36glohS6Zs/edit?usp=sharing)
 * [CSS Animations](https://docs.google.com/presentation/d/1y3sfRGfI5j9RdzQKoUcMwAEiX1nfsSvka6_EPDrQi_g/edit?usp=sharing)
+* [JavaScript Review](https://docs.google.com/presentation/d/1geZHCwN-yZXVkNHUGNga8XpEgZ4GnVuASLXO8jZXG7M/edit?usp=sharing)
 
 **Additional Resources**
 * [Flexbox Cheatsheet](https://www.sketchingwithcss.com/samplechapter/cheatsheet.html)
