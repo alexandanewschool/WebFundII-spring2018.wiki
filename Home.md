@@ -11,6 +11,7 @@ Welcome to the Web Fundamentals for Journalists II (Spring 2018) Wiki!
 * [API](https://docs.google.com/presentation/d/1L-bhnksjZ-xRahofbO8xgtHNcPtIp38zICPM2ZGoPcw/edit?usp=sharing)
 * [Beginner D3](https://docs.google.com/presentation/d/1LTypuY18VntjJUDwxMBhd9U92fwdCOtC2DQ22wpp3VQ/edit?usp=sharing)
 * [D3](https://drive.google.com/open?id=1IwKawIBB_mjGPp6fDInGuZvWI8IC1uv263hGvkNLEEA) 
+* [Final Project](https://docs.google.com/presentation/d/1PlP5mSBK9NQlA1oF3ONUUbOPxLJ7cfJuzV5eB8svhp0/edit?usp=sharing)
 
 **Additional Resources**
 * [Flexbox Cheatsheet](https://www.sketchingwithcss.com/samplechapter/cheatsheet.html)
